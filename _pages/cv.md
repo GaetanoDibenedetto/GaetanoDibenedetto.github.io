@@ -92,6 +92,7 @@ Awards
 
 Grants
 ======
+* TU Delft Sport Institute Grant, 2025
 * Umap25: Travel Grant
 * Umap24: Travel Grant
 * AIxIA24: Travel Grant
