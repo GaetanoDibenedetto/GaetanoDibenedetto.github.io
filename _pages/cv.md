@@ -16,21 +16,22 @@ Education
 
 Publications
 ======
-* G. <ins>Dibenedetto</ins>, P. Lops, P. Lovreglio, M. Polignano, R. Ravallese, and H. Torkamaan. **SAFELIFT: Safety-Aware Feedback for Ergonomic Lifting & Injury-Free Tasks**. In 31st International Conference on Intelligent User Interfaces, IUI ’26, Paphos, Cyprus, March 23–26, 2026 - [[Paper](https://github.com/GaetanoDibenedetto/IUI26/blob/main/pdf/paper.pdf)] [[Code](https://github.com/GaetanoDibenedetto/IUI26)] [[Dataset](https://zenodo.org/records/18243098)]
+* G. <ins>Dibenedetto</ins>, S. Labianca, M. Polignano and P. Lops. **Evaluating Generative Text-to-Motion for Occupational Wellbeing Recommender Systems**. In Joint Proceedings of the ACM UMAP Workshops 2026, UMAP 2026, June 8–11, 2026, Gothenburg, Sweden - [[Paper](https://ceur-ws.org/Vol-4206/llm4wellrec-2.pdf)] [[Code](https://github.com/GaetanoDibenedetto/llm4wellrec)] [[🏆](/files/llm4wellrec_umap26.pdf)]
+* G. <ins>Dibenedetto</ins>, P. Lops, P. Lovreglio, M. Polignano, R. Ravallese, and H. Torkamaan. **SAFELIFT: Safety-Aware Feedback for Ergonomic Lifting & Injury-Free Tasks**. In 31st International Conference on Intelligent User Interfaces, IUI ’26, Paphos, Cyprus, March 23–26, 2026 - [[Paper](https://github.com/GaetanoDibenedetto/IUI26/blob/main/pdf/paper.pdf)] [[Code](https://github.com/GaetanoDibenedetto/IUI26)] [[Dataset](https://zenodo.org/records/18243098)] 
 * G. <ins>Dibenedetto</ins>, P. Lops, M. Polignano, and H. Torkamaan. **Lift It Up Right: A Recommender System for Safer Lifting Postures**. In Proceedings of the Nineteenth ACM Conference on Recommender Systems, RecSys ’25, Prague, Czech Republic, September 22–26, 2025 -  [[Paper](https://github.com/GaetanoDibenedetto/recsys25/blob/main/pdf/paper.pdf)] [[Code](https://github.com/GaetanoDibenedetto/recsys25)]
 *  G. <ins>Dibenedetto</ins>, E. Musacchio, M. Polignano, and P. Lops. **Fine-Tuning Large Multimodal Models for Fitness Action Quality Assessment**. In Adjunct Proceedings of the 33rd ACM Conference on User Modeling, Adaptation and Personalization, UMAP Adjunct 2025, New York City, USA, June 16-19, 2025 - [[Paper](https://github.com/GaetanoDibenedetto/UMAP25/blob/main/pdf/paper.pdf)] [[Code](https://github.com/GaetanoDibenedetto/UMAP25)]
-* G. <ins>Dibenedetto</ins>, S. Sotiropoulos, M. Polignano, G. Cavallo, and P. Lops. **Comparing Human Pose Estimation through deep learning approaches: An overview.** Computer Vision and Image Understanding, 252:104297, 2025 - [[Paper](https://www.sciencedirect.com/science/article/pii/S1077314225000207)]
-* G. <ins>Dibenedetto</ins>. **Leveraging Human Pose Estimation to improve Health Recommender Systems.** In Proceedings of the AIxIA Doctoral Consortium 2024 co-located with the 23rd International Conference of the Italian Association for Artificial Intelligence (AIxIA 2024), 2024 - [[Paper](https://ceur-ws.org/Vol-3914/short72.pdf)]
-* G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, and G. Semeraro. **Prompting Large Language Models for Tailored Exercise Recommendations in Office Spaces.** In Proceedings of the 6th International Workshop on Health Recommender Systems co-located with 18th ACM Conference on Recommender Systems, Bari, Italy, October 14-18, 2024 - [[Paper](https://ceur-ws.org/Vol-3823/9_Dibenedetto_prompting_158.pdf)] [[Code](https://github.com/GaetanoDibenedetto/healthrecsys24)]
-* G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, and G. Semeraro. **Human Pose Estimation for Explainable Corrective Feedbacks in Office Spaces.** In Adjunct Proceedings of the 32nd ACM Conference on User Modeling, Adaptation and Personalization, UMAP Adjunct 2024, Cagliari, Italy, July 1-4, 2024 - [[Paper](https://www.researchgate.net/publication/381818167_Human_Pose_Estimation_for_Explainable_Corrective_Feedbacks_in_Office_Spaces)] [[Code](https://github.com/GaetanoDibenedetto/Explainable-Corrective-Feedbacks)]
-* G. <ins>Dibenedetto</ins>. **A New Perspective in Health Recommendations: Integration of Human Pose Estimation.** In Proceedings of the 18th ACM Conference on Recommender Systems, Bari, Italy, October 14-18, RecSys ’24, 2024 - [[Paper](https://www.researchgate.net/profile/Gaetano-Dibenedetto/publication/384744632_A_New_Perspective_in_Health_Recommendations_Integration_of_Human_Pose_Estimation/links/6707ae6bffe5b728123e16c4/A-New-Perspective-in-Health-Recommendations-Integration-of-Human-Pose-Estimation.pdf)]
-* G. <ins>Dibenedetto</ins>, M. Andretta, E. Musacchio, M. Polignano, and G. Semeraro. **A Multimodal Approach for Symbiotic Recommender Systems.** ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/32.pdf)]
-* M. Andretta, G. <ins>Dibenedetto</ins>, M. Polignano, and G. Semeraro. **CREASY - CRoss-modality sEssion bAsed SYstem.** ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/31.pdf)]
+* G. <ins>Dibenedetto</ins>, S. Sotiropoulos, M. Polignano, G. Cavallo, and P. Lops. **Comparing Human Pose Estimation through deep learning approaches: An overview**. Computer Vision and Image Understanding, 252:104297, 2025 - [[Paper](https://www.sciencedirect.com/science/article/pii/S1077314225000207)]
+* G. <ins>Dibenedetto</ins>. **Leveraging Human Pose Estimation to improve Health Recommender Systems**. In Proceedings of the AIxIA Doctoral Consortium 2024 co-located with the 23rd International Conference of the Italian Association for Artificial Intelligence (AIxIA 2024), 2024 - [[Paper](https://ceur-ws.org/Vol-3914/short72.pdf)] [[🏆](/files/AIxIA_DC_award.pdf)]
+* G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, and G. Semeraro. **Prompting Large Language Models for Tailored Exercise Recommendations in Office Spaces**. In Proceedings of the 6th International Workshop on Health Recommender Systems co-located with 18th ACM Conference on Recommender Systems, Bari, Italy, October 14-18, 2024 - [[Paper](https://ceur-ws.org/Vol-3823/9_Dibenedetto_prompting_158.pdf)] [[Code](https://github.com/GaetanoDibenedetto/healthrecsys24)]
+* G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, and G. Semeraro. **Human Pose Estimation for Explainable Corrective Feedbacks in Office Spaces**. In Adjunct Proceedings of the 32nd ACM Conference on User Modeling, Adaptation and Personalization, UMAP Adjunct 2024, Cagliari, Italy, July 1-4, 2024 - [[Paper](https://www.researchgate.net/publication/381818167_Human_Pose_Estimation_for_Explainable_Corrective_Feedbacks_in_Office_Spaces)] [[Code](https://github.com/GaetanoDibenedetto/Explainable-Corrective-Feedbacks)]
+* G. <ins>Dibenedetto</ins>. **A New Perspective in Health Recommendations: Integration of Human Pose Estimation**. In Proceedings of the 18th ACM Conference on Recommender Systems, Bari, Italy, October 14-18, RecSys ’24, 2024 - [[Paper](https://www.researchgate.net/profile/Gaetano-Dibenedetto/publication/384744632_A_New_Perspective_in_Health_Recommendations_Integration_of_Human_Pose_Estimation/links/6707ae6bffe5b728123e16c4/A-New-Perspective-in-Health-Recommendations-Integration-of-Human-Pose-Estimation.pdf)]
+* G. <ins>Dibenedetto</ins>, M. Andretta, E. Musacchio, M. Polignano, and G. Semeraro. **A Multimodal Approach for Symbiotic Recommender Systems**. ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/32.pdf)]
+* M. Andretta, G. <ins>Dibenedetto</ins>, M. Polignano, and G. Semeraro. **CREASY - CRoss-modality sEssion bAsed SYstem**. ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/31.pdf)]
 
 Visiting Experience
 ======
 
-**Visiting PhD Student (6 months)**  
+**Visiting Ph.D. Student (6 months)**  
 *Delft University of Technology (TUDelft)*  
 Faculty of Technology, Policy and Management – Multi Actor Systems - System Engineering  
 **March 1, 2025 – August 31, 2025**
@@ -43,12 +44,23 @@ Community Service
   * [Review activity for IEEE intelligent systems](https://publons.com/wos-op/review/author/vE7kyeSh/). 2024
   * Review activity for International journal of human-computer studies. 2024
 
+* RecSys26 - 20th ACM Conference on Recommender Systems
+  * Program Committee - Full Papers
+  * Program Committee - Short Papers
+  * Program Committee - Workshop IntRS
+
+* Umap26 - 34th ACM Conference on User Modeling, Adaptation and Personalization
+  * Program Committee - Full and Short Papers Track
+  * Program Committee - Workshop ExUM
+
 * WWW2026 - ACM Web Conference 
   * Program Committee
 
 * RecSys25 - 19th ACM Conference on Recommender Systems
   * Program Committee - Full Papers
   * Program Committee - Short Papers
+  * Program Committee - Workshop BEYOND
+  
 
 * Umap25 - 33rd ACM Conference on User Modeling, Adaptation and Personalization
   * Program Committee - Full and Short Papers Track
@@ -75,7 +87,8 @@ Community Service
 
 Awards
 ======
-* AIxIA24: Best Paper of the Doctoral Consortium
+* LLM4WellRec@UMAP26: [Best Paper Award](/files/llm4wellrec_umap26.pdf)
+* AIxIA24: [Best Paper of the Doctoral Consortium](/files/AIxIA_DC_award.pdf)
 
 Grants
 ======
