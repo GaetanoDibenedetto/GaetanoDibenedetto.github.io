@@ -2,7 +2,7 @@
 permalink: /
 author_profile: true
 seo_title: "Gaetano Dibenedetto"
-description: "Gaetano Dibenedetto is a Ph.D. Candidate in Computer Science and Mathematics at University of Bari, specializing in Multimodal Deep Learning, Large Multimodal Models, and Digital Healthcare."
+description: "Gaetano Dibenedetto is a Ph.D. Candidate in Artificial Intelligence at University of Bari, specializing in Health Recommender Systems, Computer Vision, and Human Pose Estimation."
 title: "About Me"
 redirect_from: 
   - /about/
