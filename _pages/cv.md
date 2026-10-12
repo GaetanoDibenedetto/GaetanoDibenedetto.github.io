@@ -7,11 +7,20 @@ redirect_from:
 ---
 {% include base_path %}
 
+[**Download my CV (PDF)**](/files/Dibenedetto___CV.pdf){: .btn .btn--primary }
+
 Education
 ======
-* Ph.D. Student in Computer Science and Mathematics, University of Bari Aldo Moro, October 2023 – Present
-* M.S. in Computer Science, University of Bari Aldo Moro, October 2021 – July 2023
-* B.S. in Computer Science, University of Bari Aldo Moro, October 2018 – July 2021
+* **Ph.D. Candidate in Computer Science and Mathematics**, University of Bari Aldo Moro, *October 2023 – September 2026*
+  * Advisor: Prof. Pasquale Lops
+  * Dissertation: *Artificial Intelligence Approaches for Digital Healthcare through Pose Detection and Recommender Systems in eHealth* (Co-funded by Naps Lab S.R.L.S.)
+  * **Defense Expected: December 15, 2026**
+* **M.S. in Computer Science**, University of Bari Aldo Moro, *October 2021 – July 2023*
+  * Advisors: Prof. Giovanni Semeraro and Dr. Marco Polignano
+  * Thesis: *Multimodal Recommender Systems*
+* **B.S. in Computer Science**, University of Bari Aldo Moro, *October 2018 – July 2021*
+  * Advisors: Prof. Pasquale Lops and Dr. Marco Polignano
+  * Thesis: *Medical Diagnosis Based on Techniques of Reinforcement Learning*
 
 
 Publications
@@ -28,13 +37,24 @@ Publications
 * G. <ins>Dibenedetto</ins>, M. Andretta, E. Musacchio, M. Polignano, and G. Semeraro. **A Multimodal Approach for Symbiotic Recommender Systems**. ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/32.pdf)]
 * M. Andretta, G. <ins>Dibenedetto</ins>, M. Polignano, and G. Semeraro. **CREASY - CRoss-modality sEssion bAsed SYstem**. ICITIES23, 2023 - [[Paper](https://icities23.unisa.it/papers/31.pdf)]
 
-Visiting Experience
+Research Appointments
 ======
+* **Visiting Ph.D. Researcher**, Delft University of Technology (TU Delft, Netherlands) *(March 2025 – August 2025)*
+  * Faculty of Technology, Policy and Management – Multi Actor Systems - System Engineering
+  * Conducted advanced research on multimodal deep learning and computer vision architectures.
+  * Collaborated within an international, multidisciplinary research group, developing robust pipelines for multimodal modeling and evaluation.
+  * Supported by the TU Delft Sport Institute Grant.
+* **Doctoral Researcher**, University of Bari Aldo Moro *(October 2023 – Present)*
+  * Leading research on large multimodal models, vision-language transformers, and human pose estimation.
+  * Developing machine learning pipelines combining computer vision feature extractors with generative and discriminative models for eHealth.
+  * Co-authored peer-reviewed papers published in top-tier international venues (ACM UMAP, ACM RecSys, ACM IUI, Elsevier CVIU).
 
-**Visiting Ph.D. Student (6 months)**  
-*Delft University of Technology (TUDelft)*  
-Faculty of Technology, Policy and Management – Multi Actor Systems - System Engineering  
-**March 1, 2025 – August 31, 2025**
+Key Research Projects
+======
+* **SAFELIFT – Safety-Aware Feedback for Ergonomic Lifting:** Engineered an end-to-end framework integrating deep computer vision models with generative reasoning to provide real-time, explainable feedback on human movement, reducing workplace injury risks (published at ACM IUI 2026).
+* **Fine-Tuning Large Multimodal Models for Action Quality Assessment:** Fine-tuned state-of-the-art vision-language models (e.g., LLaVA, Qwen-VL, SigLIP) on complex visual actions and postures, validating model predictions and reliability against human expert annotations (published at ACM UMAP 2025).
+* **Human Pose Estimation for Explainable Corrective Feedback:** Designed and evaluated deep learning pose architectures to deliver explainable postural feedback in office environments.
+* **Wellbeing & Digital Healthcare Recommender Systems:** Designed personalization algorithms integrating heterogeneous data modalities (visual signals, structured metadata, temporal patterns) to deliver customized postural guidance and healthy habit recommendations.
 
 Community Service
 ======
@@ -92,12 +112,30 @@ Awards
 
 Grants
 ======
-* TU Delft Sport Institute Grant, 2025
-* Umap25: Travel Grant
-* Umap24: Travel Grant
-* AIxIA24: Travel Grant
+* TU Delft Sport Institute Grant (2025)
+* ACM UMAP Travel Grants (2024, 2025)
+* AIxIA Travel Grant (2024)
 
-Projects in Master's and Bachelor's Courses
+Teaching & Pedagogical Experience
+======
+* **Teaching Assistant & Laboratory Instructor**, University of Bari Aldo Moro
+  * Supported academic coursework across Computer Science curricula, conducting hands-on laboratory sessions in Python programming, machine learning foundations, and data processing.
+  * Mentored undergraduate and graduate students on coursework assignments, providing one-on-one formative feedback.
+* **Student Mentoring & Thesis Co-Supervision**, University of Bari Aldo Moro
+  * Co-supervised B.S. and M.S. students on their final graduation theses, guiding research design, experimental setup, and PyTorch implementations in computer vision and multimodal AI.
+  * Fostered student competency in rigorous experimental validation, scientific writing, and reproducible research workflows.
+
+Technical & Methodological Competencies
+======
+* **Core AI & Machine Learning:** Python, PyTorch, Hugging Face Transformers, Scikit-learn, Large Multimodal Models, CNNs, Vision Transformers, OpenCV.
+* **Methodologies & Analysis:** Multimodal Recommender Systems, Temporal Action Localization, Semantic Clustering, High-Dimensional Embedding Extraction, Web Data Collection, REST APIs, Git, Linux/Bash, LaTeX.
+
+Languages
+======
+* **Italian:** Native
+* **English:** Fluent (Professional Working Proficiency)
+
+Academic Coursework Projects
 ======
 ### Multimodal Recommender Systems
 *Master's Thesis Project (February 2023 - July 2023)*
