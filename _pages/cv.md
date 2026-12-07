@@ -56,54 +56,27 @@ Key Research Projects
 * **Human Pose Estimation for Explainable Corrective Feedback:** Designed and evaluated deep learning pose architectures to deliver explainable postural feedback in office environments.
 * **Wellbeing & Digital Healthcare Recommender Systems:** Designed personalization algorithms integrating heterogeneous data modalities (visual signals, structured metadata, temporal patterns) to deliver customized postural guidance and healthy habit recommendations.
 
-Community Service
+Organizational Roles
 ======
-* Journals Peer review
-  * [Journal of Sports Sciences](https://publons.com/wos-op/review/author/KdcQ6pyP/). 2025
-  * User Modeling and User-Adapted Interaction. 2025
-  * [Review activity for IEEE intelligent systems](https://publons.com/wos-op/review/author/vE7kyeSh/). 2024
-  * Review activity for International journal of human-computer studies. 2024
+* **Local Organizing Committee Member**, [HCAI Symposium 2026](https://ovgu-hcai.github.io/symposium2026/#/organisers) – 4th Human-Centred Artificial Intelligence Symposium, Magdeburg, Germany, December 7–8, 2026
+* **Local Co-Chair**, RecSys 2024 – 18th ACM Conference on Recommender Systems, Bari, Italy, October 14–18, 2024
+* **Student Volunteer**, RecSys 2024 · UMAP 2024 · UMAP 2025
 
-* RecSys26 - 20th ACM Conference on Recommender Systems
-  * Program Committee - Full Papers
-  * Program Committee - Short Papers
-  * Program Committee - Workshop IntRS
-
-* Umap26 - 34th ACM Conference on User Modeling, Adaptation and Personalization
-  * Program Committee - Full and Short Papers Track
-  * Program Committee - Workshop ExUM
-
-* WWW2026 - ACM Web Conference 
-  * Program Committee
-
-* RecSys25 - 19th ACM Conference on Recommender Systems
-  * Program Committee - Full Papers
-  * Program Committee - Short Papers
-  * Program Committee - Workshop BEYOND
-  
-
-* Umap25 - 33rd ACM Conference on User Modeling, Adaptation and Personalization
-  * Program Committee - Full and Short Papers Track
-  * Program Committee - Workshop ExUM
-  * Program Committee - Late Breaking Results and Demo Papers Track
-  * Student Volunteer
-
-* RecSys24 - 18th ACM Conference on Recommender Systems
-  * Local Co-Chair
-  * Program Committee - Full Papers
-  * Program Committee - Short Papers
-  * Program Committee - Workshop RecSoGood
-  * Program Committee - Workshop HealthRecSys 
-  * Student Volunteer
-
-* Umap24 - 32nd ACM Conference on User Modeling, Adaptation and Personalization
-  * Program Committee - Full and Short Papers Track
-  * Program Committee - Workshop ExUM
-  * Program Committee - Late Breaking Results and Demo Papers Track
-  * Student Volunteer 
-
-* AIxIA 2024 - 23rd International Conference of the Italian Association for Artificial Intelligence
-  * Program Committee - Workshop NL4AI2024
+Reviewing Service
+======
+* **Program Committee**
+  * ACM RecSys – 2024, 2025, 2026 (Full Papers, Short Papers)
+    * Workshops: IntRS 2026, BEYOND 2025, RecSoGood 2024, HealthRecSys 2024
+  * ACM UMAP – 2024, 2025, 2026 (Full and Short Papers Track)
+    * Late Breaking Results and Demo Papers Track: 2024, 2025
+    * Workshop: ExUM 2024, 2025, 2026
+  * ACM Web Conference (WWW) – 2026
+  * AIxIA 2024 – Workshop NL4AI
+* **Journal Reviewer**
+  * [Journal of Sports Sciences](https://publons.com/wos-op/review/author/KdcQ6pyP/) – 2025
+  * User Modeling and User-Adapted Interaction – 2025
+  * [IEEE Intelligent Systems](https://publons.com/wos-op/review/author/vE7kyeSh/) – 2024
+  * International Journal of Human-Computer Studies – 2024
 
 Awards
 ======
