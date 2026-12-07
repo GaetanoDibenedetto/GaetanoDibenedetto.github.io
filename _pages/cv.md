@@ -58,8 +58,8 @@ Key Research Projects
 
 Organizational Roles
 ======
-* **Local Organizing Committee Member**, [HCAI Symposium 2026](https://ovgu-hcai.github.io/symposium2026/#/organisers) – 4th Human-Centred Artificial Intelligence Symposium, Magdeburg, Germany, December 7–8, 2026
-* **Local Co-Chair**, RecSys 2024 – 18th ACM Conference on Recommender Systems, Bari, Italy, October 14–18, 2024
+* **Local Organizing Committee Member**, [HCAI Symposium 2026](https://ovgu-hcai.github.io/symposium2026/) – 4th Human-Centred Artificial Intelligence Symposium, Magdeburg, Germany, December 7–8, 2026
+* **Local Co-Chair**, [RecSys 2024](https://recsys.acm.org/recsys24/) – 18th ACM Conference on Recommender Systems, Bari, Italy, October 14–18, 2024
 * **Student Volunteer**, RecSys 2024 · UMAP 2024 · UMAP 2025
 
 Reviewing Service
