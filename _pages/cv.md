@@ -11,10 +11,10 @@ redirect_from:
 
 Education
 ======
-* **Ph.D. Candidate in Computer Science and Mathematics**, University of Bari Aldo Moro, *October 2023 – September 2026*
+* **Ph.D. in Computer Science and Mathematics**, University of Bari Aldo Moro, *October 2023 – December 2026*
   * Advisor: Prof. Pasquale Lops
-  * Dissertation: *Artificial Intelligence Approaches for Digital Healthcare through Pose Detection and Recommender Systems in eHealth* (Co-funded by Naps Lab S.R.L.S.)
-  * **Defense Expected: December 15, 2026**
+  * Dissertation: *Artificial Intelligence Approaches for Digital Health through Human Pose Estimation and Wellbeing Recommender Systems* (Co-funded by Naps Lab S.R.L.S.)
+  * **Defended: December 16, 2026**
 * **M.S. in Computer Science**, University of Bari Aldo Moro, *October 2021 – July 2023*
   * Advisors: Prof. Giovanni Semeraro and Dr. Marco Polignano
   * Thesis: *Multimodal Recommender Systems*
@@ -39,14 +39,15 @@ Publications
 
 Research Appointments
 ======
+* **Postdoctoral Researcher**, Otto von Guericke University Magdeburg (OVGU, Germany) *(November 2026 – Present)*
 * **Visiting Ph.D. Researcher**, Delft University of Technology (TU Delft, Netherlands) *(March 2025 – August 2025)*
   * Faculty of Technology, Policy and Management – Multi Actor Systems - System Engineering
   * Conducted advanced research on multimodal deep learning and computer vision architectures.
   * Collaborated within an international, multidisciplinary research group, developing robust pipelines for multimodal modeling and evaluation.
   * Supported by the TU Delft Sport Institute Grant.
-* **Doctoral Researcher**, University of Bari Aldo Moro *(October 2023 – Present)*
-  * Leading research on large multimodal models, vision-language transformers, and human pose estimation.
-  * Developing machine learning pipelines combining computer vision feature extractors with generative and discriminative models for eHealth.
+* **Doctoral Researcher**, University of Bari Aldo Moro *(October 2023 – December 2026)*
+  * Led research on large multimodal models, vision-language transformers, and human pose estimation.
+  * Developed machine learning pipelines combining computer vision feature extractors with generative and discriminative models for eHealth.
   * Co-authored peer-reviewed papers published in top-tier international venues (ACM UMAP, ACM RecSys, ACM IUI, Elsevier CVIU).
 
 Key Research Projects
