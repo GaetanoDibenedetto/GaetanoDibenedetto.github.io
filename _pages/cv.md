@@ -55,15 +55,15 @@ Publications
 
 * **Lift It Up Right: A Recommender System for Safer Lifting Postures**<br>
   G. <ins>Dibenedetto</ins>, P. Lops, M. Polignano, H. Torkamaan<br>
-  *ACM RecSys 2025* · [[PDF](https://github.com/GaetanoDibenedetto/recsys25/blob/main/pdf/paper.pdf)] [[DOI](https://doi.org/10.1145/3705328.3759314)] [[Code](https://github.com/GaetanoDibenedetto/recsys25)]
+  *LBR @ ACM RecSys 2025* · [[PDF](https://github.com/GaetanoDibenedetto/recsys25/blob/main/pdf/paper.pdf)] [[DOI](https://doi.org/10.1145/3705328.3759314)] [[Code](https://github.com/GaetanoDibenedetto/recsys25)]
 
 * **Fine-Tuning Large Multimodal Models for Fitness Action Quality Assessment**<br>
   G. <ins>Dibenedetto</ins>, E. Musacchio, M. Polignano, P. Lops<br>
-  *ACM UMAP 2025 (Adjunct)* · [[PDF](https://github.com/GaetanoDibenedetto/UMAP25/blob/main/pdf/paper.pdf)] [[DOI](https://doi.org/10.1145/3708319.3733684)] [[Code](https://github.com/GaetanoDibenedetto/UMAP25)]
+  *LBR @ ACM UMAP 2025* · [[PDF](https://github.com/GaetanoDibenedetto/UMAP25/blob/main/pdf/paper.pdf)] [[DOI](https://doi.org/10.1145/3708319.3733684)] [[Code](https://github.com/GaetanoDibenedetto/UMAP25)]
 
 * **Leveraging Human Pose Estimation to improve Health Recommender Systems**<br>
   G. <ins>Dibenedetto</ins><br>
-  *AIxIA 2024 Doctoral Consortium* · 🏆 [Best Paper Award](/files/AIxIA_DC_award.pdf) · [[PDF](https://ceur-ws.org/Vol-3914/short72.pdf)]
+  *Doctoral Consortium @ AIxIA 2024* · 🏆 [Best Paper Award](/files/AIxIA_DC_award.pdf) · [[PDF](https://ceur-ws.org/Vol-3914/short72.pdf)]
 
 * **Prompting Large Language Models for Tailored Exercise Recommendations in Office Spaces**<br>
   G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, G. Semeraro<br>
@@ -71,11 +71,11 @@ Publications
 
 * **Human Pose Estimation for Explainable Corrective Feedbacks in Office Spaces**<br>
   G. <ins>Dibenedetto</ins>, M. Polignano, P. Lops, G. Semeraro<br>
-  *ACM UMAP 2024 (Adjunct)* · [[PDF](https://www.researchgate.net/publication/381818167_Human_Pose_Estimation_for_Explainable_Corrective_Feedbacks_in_Office_Spaces)] [[DOI](https://doi.org/10.1145/3631700.3665184)] [[Code](https://github.com/GaetanoDibenedetto/Explainable-Corrective-Feedbacks)]
+  *ExUM @ ACM UMAP 2024* · [[PDF](https://www.researchgate.net/publication/381818167_Human_Pose_Estimation_for_Explainable_Corrective_Feedbacks_in_Office_Spaces)] [[DOI](https://doi.org/10.1145/3631700.3665184)] [[Code](https://github.com/GaetanoDibenedetto/Explainable-Corrective-Feedbacks)]
 
 * **A New Perspective in Health Recommendations: Integration of Human Pose Estimation**<br>
   G. <ins>Dibenedetto</ins><br>
-  *ACM RecSys 2024 Doctoral Symposium* · [[PDF](https://www.researchgate.net/profile/Gaetano-Dibenedetto/publication/384744632_A_New_Perspective_in_Health_Recommendations_Integration_of_Human_Pose_Estimation/links/6707ae6bffe5b728123e16c4/A-New-Perspective-in-Health-Recommendations-Integration-of-Human-Pose-Estimation.pdf)] [[DOI](https://doi.org/10.1145/3640457.3688026)]
+  *Doctoral Symposium @ ACM RecSys 2024* · [[PDF](https://www.researchgate.net/profile/Gaetano-Dibenedetto/publication/384744632_A_New_Perspective_in_Health_Recommendations_Integration_of_Human_Pose_Estimation/links/6707ae6bffe5b728123e16c4/A-New-Perspective-in-Health-Recommendations-Integration-of-Human-Pose-Estimation.pdf)] [[DOI](https://doi.org/10.1145/3640457.3688026)]
 
 * **A Multimodal Approach for Symbiotic Recommender Systems**<br>
   G. <ins>Dibenedetto</ins>, M. Andretta, E. Musacchio, M. Polignano, G. Semeraro<br>
